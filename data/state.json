@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-11-30T01:54:26.143287+09:00",
+  "last_check": "2026-11-30T07:06:52.500921+09:00",
   "notified_bids": {
     "bid_g_2ee07ef88e18cae0:R26BK01802292-000": {
       "notified_at": "2026-11-01T14:51:47.590230+09:00",
@@ -534636,6 +534636,42 @@
       "keyword": "구매",
       "notice_type": "bid",
       "topic": "and_bid_g_33500a787e27c740"
+    },
+    "bid_s_1f592922614ca38c:R26BK01864032-000": {
+      "notified_at": "2026-11-30T07:06:46.539696+09:00",
+      "keyword": "정보시스템",
+      "notice_type": "bid",
+      "topic": "bid_s_1f592922614ca38c"
+    },
+    "and_bid_s_1f592922614ca38c:R26BK01864032-000": {
+      "notified_at": "2026-11-30T07:06:46.708246+09:00",
+      "keyword": "정보시스템",
+      "notice_type": "bid",
+      "topic": "and_bid_s_1f592922614ca38c"
+    },
+    "bid_s_2ee07ef88e18cae0:R26BK01857391-000": {
+      "notified_at": "2026-11-30T07:06:46.872879+09:00",
+      "keyword": "용역",
+      "notice_type": "bid",
+      "topic": "bid_s_2ee07ef88e18cae0"
+    },
+    "and_bid_s_2ee07ef88e18cae0:R26BK01857391-000": {
+      "notified_at": "2026-11-30T07:06:47.076744+09:00",
+      "keyword": "용역",
+      "notice_type": "bid",
+      "topic": "and_bid_s_2ee07ef88e18cae0"
+    },
+    "bid_s_2ee07ef88e18cae0:R26BK01864032-000": {
+      "notified_at": "2026-11-30T07:06:47.321989+09:00",
+      "keyword": "용역",
+      "notice_type": "bid",
+      "topic": "bid_s_2ee07ef88e18cae0"
+    },
+    "and_bid_s_2ee07ef88e18cae0:R26BK01864032-000": {
+      "notified_at": "2026-11-30T07:06:47.477041+09:00",
+      "keyword": "용역",
+      "notice_type": "bid",
+      "topic": "and_bid_s_2ee07ef88e18cae0"
     }
   },
   "notified_prebids": {
