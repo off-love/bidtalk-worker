@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-05T06:36:53.856136+09:00",
+  "last_check": "2026-12-05T06:54:53.535800+09:00",
   "notified_bids": {
     "bid_s_2ee07ef88e18cae0:R26BK01789329-001": {
       "notified_at": "2026-11-05T07:05:38.808523+09:00",
@@ -849098,6 +849098,18 @@
       "keyword": "환경",
       "notice_type": "prebid",
       "topic": "and_pre_g_5d36e09c3271e0e7"
+    },
+    "pre_s_2ee07ef88e18cae0:R26BD00312388": {
+      "notified_at": "2026-12-05T06:54:49.564132+09:00",
+      "keyword": "용역",
+      "notice_type": "prebid",
+      "topic": "pre_s_2ee07ef88e18cae0"
+    },
+    "and_pre_s_2ee07ef88e18cae0:R26BD00312388": {
+      "notified_at": "2026-12-05T06:54:49.762521+09:00",
+      "keyword": "용역",
+      "notice_type": "prebid",
+      "topic": "and_pre_s_2ee07ef88e18cae0"
     }
   }
 }
