@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-07T07:19:47.158293+09:00",
+  "last_check": "2026-12-07T07:28:01.301805+09:00",
   "notified_bids": {
     "bid_s_32e83e92d45d71f6:R26BK01815758-000": {
       "notified_at": "2026-11-07T10:49:47.626072+09:00",
@@ -599028,6 +599028,66 @@
       "keyword": "분석",
       "notice_type": "bid",
       "topic": "and_bid_g_45ec3425c8b02734"
+    },
+    "bid_s_4a827e33535875aa:R26BK01882640-000": {
+      "notified_at": "2026-12-07T07:27:56.782062+09:00",
+      "keyword": "설계",
+      "notice_type": "bid",
+      "topic": "bid_s_4a827e33535875aa"
+    },
+    "and_bid_s_4a827e33535875aa:R26BK01882640-000": {
+      "notified_at": "2026-12-07T07:27:57.006703+09:00",
+      "keyword": "설계",
+      "notice_type": "bid",
+      "topic": "and_bid_s_4a827e33535875aa"
+    },
+    "bid_s_ce2e154c6fcc6b11:R26BK01882640-000": {
+      "notified_at": "2026-12-07T07:27:57.221190+09:00",
+      "keyword": "감리",
+      "notice_type": "bid",
+      "topic": "bid_s_ce2e154c6fcc6b11"
+    },
+    "and_bid_s_ce2e154c6fcc6b11:R26BK01882640-000": {
+      "notified_at": "2026-12-07T07:27:57.412262+09:00",
+      "keyword": "감리",
+      "notice_type": "bid",
+      "topic": "and_bid_s_ce2e154c6fcc6b11"
+    },
+    "bid_s_2ee07ef88e18cae0:R26BK01882640-000": {
+      "notified_at": "2026-12-07T07:27:57.594217+09:00",
+      "keyword": "용역",
+      "notice_type": "bid",
+      "topic": "bid_s_2ee07ef88e18cae0"
+    },
+    "and_bid_s_2ee07ef88e18cae0:R26BK01882640-000": {
+      "notified_at": "2026-12-07T07:27:57.834405+09:00",
+      "keyword": "용역",
+      "notice_type": "bid",
+      "topic": "and_bid_s_2ee07ef88e18cae0"
+    },
+    "bid_c_8cd58eab1de8b2f5:R26BK01871527-000": {
+      "notified_at": "2026-12-07T07:27:59.247712+09:00",
+      "keyword": "전기",
+      "notice_type": "bid",
+      "topic": "bid_c_8cd58eab1de8b2f5"
+    },
+    "and_bid_c_8cd58eab1de8b2f5:R26BK01871527-000": {
+      "notified_at": "2026-12-07T07:27:59.482165+09:00",
+      "keyword": "전기",
+      "notice_type": "bid",
+      "topic": "and_bid_c_8cd58eab1de8b2f5"
+    },
+    "bid_c_8cd58eab1de8b2f5:R26BK01871515-000": {
+      "notified_at": "2026-12-07T07:27:59.730212+09:00",
+      "keyword": "전기",
+      "notice_type": "bid",
+      "topic": "bid_c_8cd58eab1de8b2f5"
+    },
+    "and_bid_c_8cd58eab1de8b2f5:R26BK01871515-000": {
+      "notified_at": "2026-12-07T07:27:59.949600+09:00",
+      "keyword": "전기",
+      "notice_type": "bid",
+      "topic": "and_bid_c_8cd58eab1de8b2f5"
     }
   },
   "notified_prebids": {
