@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-17T08:25:11.035002+09:00",
+  "last_check": "2026-12-17T08:31:08.986700+09:00",
   "notified_bids": {
     "bid_s_465f222a27475e7f:R26BK01834676-000": {
       "notified_at": "2026-11-17T09:45:25.456339+09:00",
@@ -721602,6 +721602,18 @@
       "keyword": "의료",
       "notice_type": "bid",
       "topic": "and_bid_c_182d2f97e9825c56"
+    },
+    "bid_s_2ee07ef88e18cae0:R26BK01895135-000": {
+      "notified_at": "2026-12-17T08:31:03.368074+09:00",
+      "keyword": "용역",
+      "notice_type": "bid",
+      "topic": "bid_s_2ee07ef88e18cae0"
+    },
+    "and_bid_s_2ee07ef88e18cae0:R26BK01895135-000": {
+      "notified_at": "2026-12-17T08:31:03.793336+09:00",
+      "keyword": "용역",
+      "notice_type": "bid",
+      "topic": "and_bid_s_2ee07ef88e18cae0"
     }
   },
   "notified_prebids": {
