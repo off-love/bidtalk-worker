@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-21T02:15:46.625008+09:00",
+  "last_check": "2026-12-21T04:14:43.060440+09:00",
   "notified_bids": {
     "bid_s_60982a61e50d3bea:R26BK01846714-000": {
       "notified_at": "2026-11-21T15:56:18.535957+09:00",
@@ -658182,6 +658182,18 @@
       "keyword": "건축",
       "notice_type": "bid",
       "topic": "and_bid_c_8e9cd60504b1a092"
+    },
+    "bid_s_2ee07ef88e18cae0:R26BK01915254-001": {
+      "notified_at": "2026-12-21T04:14:39.043888+09:00",
+      "keyword": "용역",
+      "notice_type": "bid",
+      "topic": "bid_s_2ee07ef88e18cae0"
+    },
+    "and_bid_s_2ee07ef88e18cae0:R26BK01915254-001": {
+      "notified_at": "2026-12-21T04:14:39.260771+09:00",
+      "keyword": "용역",
+      "notice_type": "bid",
+      "topic": "and_bid_s_2ee07ef88e18cae0"
     }
   },
   "notified_prebids": {
@@ -815756,6 +815768,18 @@
       "keyword": "청소",
       "notice_type": "prebid",
       "topic": "and_pre_s_8049e4b9139d36bf"
+    },
+    "pre_g_33500a787e27c740:R26BD00318029": {
+      "notified_at": "2026-12-21T04:14:42.848075+09:00",
+      "keyword": "구매",
+      "notice_type": "prebid",
+      "topic": "pre_g_33500a787e27c740"
+    },
+    "and_pre_g_33500a787e27c740:R26BD00318029": {
+      "notified_at": "2026-12-21T04:14:43.060211+09:00",
+      "keyword": "구매",
+      "notice_type": "prebid",
+      "topic": "and_pre_g_33500a787e27c740"
     }
   }
 }
