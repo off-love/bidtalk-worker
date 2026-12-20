@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-21T07:47:19.254315+09:00",
+  "last_check": "2026-12-21T08:22:10.062146+09:00",
   "notified_bids": {
     "bid_s_60982a61e50d3bea:R26BK01846714-000": {
       "notified_at": "2026-11-21T15:56:18.535957+09:00",
@@ -658206,6 +658206,102 @@
       "keyword": "용역",
       "notice_type": "bid",
       "topic": "and_bid_s_2ee07ef88e18cae0"
+    },
+    "bid_s_2ee07ef88e18cae0:R26BK01915983-000": {
+      "notified_at": "2026-12-21T08:21:39.528072+09:00",
+      "keyword": "용역",
+      "notice_type": "bid",
+      "topic": "bid_s_2ee07ef88e18cae0"
+    },
+    "and_bid_s_2ee07ef88e18cae0:R26BK01915983-000": {
+      "notified_at": "2026-12-21T08:21:39.716067+09:00",
+      "keyword": "용역",
+      "notice_type": "bid",
+      "topic": "and_bid_s_2ee07ef88e18cae0"
+    },
+    "bid_s_2ee07ef88e18cae0:R26BK01913786-000": {
+      "notified_at": "2026-12-21T08:21:39.915612+09:00",
+      "keyword": "용역",
+      "notice_type": "bid",
+      "topic": "bid_s_2ee07ef88e18cae0"
+    },
+    "and_bid_s_2ee07ef88e18cae0:R26BK01913786-000": {
+      "notified_at": "2026-12-21T08:21:40.124209+09:00",
+      "keyword": "용역",
+      "notice_type": "bid",
+      "topic": "and_bid_s_2ee07ef88e18cae0"
+    },
+    "bid_s_3ac16375aaf1de63:R26BK01915983-000": {
+      "notified_at": "2026-12-21T08:21:40.564442+09:00",
+      "keyword": "광고",
+      "notice_type": "bid",
+      "topic": "bid_s_3ac16375aaf1de63"
+    },
+    "and_bid_s_3ac16375aaf1de63:R26BK01915983-000": {
+      "notified_at": "2026-12-21T08:21:40.810663+09:00",
+      "keyword": "광고",
+      "notice_type": "bid",
+      "topic": "and_bid_s_3ac16375aaf1de63"
+    },
+    "bid_s_e9e7abfc765737f0:R26BK01914415-000": {
+      "notified_at": "2026-12-21T08:21:41.069208+09:00",
+      "keyword": "조사",
+      "notice_type": "bid",
+      "topic": "bid_s_e9e7abfc765737f0"
+    },
+    "and_bid_s_e9e7abfc765737f0:R26BK01914415-000": {
+      "notified_at": "2026-12-21T08:21:41.432006+09:00",
+      "keyword": "조사",
+      "notice_type": "bid",
+      "topic": "and_bid_s_e9e7abfc765737f0"
+    },
+    "bid_s_45ec3425c8b02734:R26BK01914415-000": {
+      "notified_at": "2026-12-21T08:21:41.585851+09:00",
+      "keyword": "분석",
+      "notice_type": "bid",
+      "topic": "bid_s_45ec3425c8b02734"
+    },
+    "and_bid_s_45ec3425c8b02734:R26BK01914415-000": {
+      "notified_at": "2026-12-21T08:21:41.767438+09:00",
+      "keyword": "분석",
+      "notice_type": "bid",
+      "topic": "and_bid_s_45ec3425c8b02734"
+    },
+    "bid_c_8cd58eab1de8b2f5:R26BK01913813-000": {
+      "notified_at": "2026-12-21T08:21:46.329186+09:00",
+      "keyword": "전기",
+      "notice_type": "bid",
+      "topic": "bid_c_8cd58eab1de8b2f5"
+    },
+    "and_bid_c_8cd58eab1de8b2f5:R26BK01913813-000": {
+      "notified_at": "2026-12-21T08:21:46.585459+09:00",
+      "keyword": "전기",
+      "notice_type": "bid",
+      "topic": "and_bid_c_8cd58eab1de8b2f5"
+    },
+    "bid_c_02cb09e20c94f203:R26BK01915987-000": {
+      "notified_at": "2026-12-21T08:21:46.764650+09:00",
+      "keyword": "차량",
+      "notice_type": "bid",
+      "topic": "bid_c_02cb09e20c94f203"
+    },
+    "and_bid_c_02cb09e20c94f203:R26BK01915987-000": {
+      "notified_at": "2026-12-21T08:21:47.240431+09:00",
+      "keyword": "차량",
+      "notice_type": "bid",
+      "topic": "and_bid_c_02cb09e20c94f203"
+    },
+    "bid_c_02cb09e20c94f203:R26BK01915986-000": {
+      "notified_at": "2026-12-21T08:21:47.504732+09:00",
+      "keyword": "차량",
+      "notice_type": "bid",
+      "topic": "bid_c_02cb09e20c94f203"
+    },
+    "and_bid_c_02cb09e20c94f203:R26BK01915986-000": {
+      "notified_at": "2026-12-21T08:21:47.679288+09:00",
+      "keyword": "차량",
+      "notice_type": "bid",
+      "topic": "and_bid_c_02cb09e20c94f203"
     }
   },
   "notified_prebids": {
@@ -815792,6 +815888,66 @@
       "keyword": "구매",
       "notice_type": "prebid",
       "topic": "and_pre_g_33500a787e27c740"
+    },
+    "pre_s_2ee07ef88e18cae0:R26BD00318032": {
+      "notified_at": "2026-12-21T08:21:42.861279+09:00",
+      "keyword": "용역",
+      "notice_type": "prebid",
+      "topic": "pre_s_2ee07ef88e18cae0"
+    },
+    "and_pre_s_2ee07ef88e18cae0:R26BD00318032": {
+      "notified_at": "2026-12-21T08:21:43.116562+09:00",
+      "keyword": "용역",
+      "notice_type": "prebid",
+      "topic": "and_pre_s_2ee07ef88e18cae0"
+    },
+    "pre_s_4da9a75910ede3ad:R26BD00318032": {
+      "notified_at": "2026-12-21T08:21:43.366651+09:00",
+      "keyword": "교육",
+      "notice_type": "prebid",
+      "topic": "pre_s_4da9a75910ede3ad"
+    },
+    "and_pre_s_4da9a75910ede3ad:R26BD00318032": {
+      "notified_at": "2026-12-21T08:21:43.584284+09:00",
+      "keyword": "교육",
+      "notice_type": "prebid",
+      "topic": "and_pre_s_4da9a75910ede3ad"
+    },
+    "pre_s_a0eadd0b05bc2eca:R26BD00318031": {
+      "notified_at": "2026-12-21T08:21:43.873900+09:00",
+      "keyword": "연구",
+      "notice_type": "prebid",
+      "topic": "pre_s_a0eadd0b05bc2eca"
+    },
+    "and_pre_s_a0eadd0b05bc2eca:R26BD00318031": {
+      "notified_at": "2026-12-21T08:21:44.076185+09:00",
+      "keyword": "연구",
+      "notice_type": "prebid",
+      "topic": "and_pre_s_a0eadd0b05bc2eca"
+    },
+    "pre_s_a5ac2b7251f6a58b:R26BD00318031": {
+      "notified_at": "2026-12-21T08:21:44.269190+09:00",
+      "keyword": "개발",
+      "notice_type": "prebid",
+      "topic": "pre_s_a5ac2b7251f6a58b"
+    },
+    "and_pre_s_a5ac2b7251f6a58b:R26BD00318031": {
+      "notified_at": "2026-12-21T08:21:44.554369+09:00",
+      "keyword": "개발",
+      "notice_type": "prebid",
+      "topic": "and_pre_s_a5ac2b7251f6a58b"
+    },
+    "pre_g_32e83e92d45d71f6:R26BD00318033": {
+      "notified_at": "2026-12-21T08:22:09.784435+09:00",
+      "keyword": "AI",
+      "notice_type": "prebid",
+      "topic": "pre_g_32e83e92d45d71f6"
+    },
+    "and_pre_g_32e83e92d45d71f6:R26BD00318033": {
+      "notified_at": "2026-12-21T08:22:10.061223+09:00",
+      "keyword": "AI",
+      "notice_type": "prebid",
+      "topic": "and_pre_g_32e83e92d45d71f6"
     }
   }
 }
