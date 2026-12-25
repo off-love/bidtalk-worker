@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-25T14:39:15.173269+09:00",
+  "last_check": "2026-12-25T15:54:01.506441+09:00",
   "notified_bids": {
     "bid_s_465f222a27475e7f:R26BK01856445-000": {
       "notified_at": "2026-11-25T18:45:48.563972+09:00",
@@ -686670,6 +686670,66 @@
       "keyword": "유지보수",
       "notice_type": "bid",
       "topic": "and_bid_s_f1d9444fc1f85128"
+    },
+    "bid_s_2ee07ef88e18cae0:R26BK01924865-000": {
+      "notified_at": "2026-12-25T15:53:57.789387+09:00",
+      "keyword": "용역",
+      "notice_type": "bid",
+      "topic": "bid_s_2ee07ef88e18cae0"
+    },
+    "and_bid_s_2ee07ef88e18cae0:R26BK01924865-000": {
+      "notified_at": "2026-12-25T15:53:57.953976+09:00",
+      "keyword": "용역",
+      "notice_type": "bid",
+      "topic": "and_bid_s_2ee07ef88e18cae0"
+    },
+    "bid_g_32e83e92d45d71f6:R26BK01924869-000": {
+      "notified_at": "2026-12-25T15:54:00.247163+09:00",
+      "keyword": "AI",
+      "notice_type": "bid",
+      "topic": "bid_g_32e83e92d45d71f6"
+    },
+    "and_bid_g_32e83e92d45d71f6:R26BK01924869-000": {
+      "notified_at": "2026-12-25T15:54:00.407133+09:00",
+      "keyword": "AI",
+      "notice_type": "bid",
+      "topic": "and_bid_g_32e83e92d45d71f6"
+    },
+    "bid_g_7d585c3842de4e43:R26BK01924869-000": {
+      "notified_at": "2026-12-25T15:54:00.586472+09:00",
+      "keyword": "서버",
+      "notice_type": "bid",
+      "topic": "bid_g_7d585c3842de4e43"
+    },
+    "and_bid_g_7d585c3842de4e43:R26BK01924869-000": {
+      "notified_at": "2026-12-25T15:54:00.765988+09:00",
+      "keyword": "서버",
+      "notice_type": "bid",
+      "topic": "and_bid_g_7d585c3842de4e43"
+    },
+    "bid_g_33500a787e27c740:R26BK01924869-000": {
+      "notified_at": "2026-12-25T15:54:00.961774+09:00",
+      "keyword": "구매",
+      "notice_type": "bid",
+      "topic": "bid_g_33500a787e27c740"
+    },
+    "and_bid_g_33500a787e27c740:R26BK01924869-000": {
+      "notified_at": "2026-12-25T15:54:01.135681+09:00",
+      "keyword": "구매",
+      "notice_type": "bid",
+      "topic": "and_bid_g_33500a787e27c740"
+    },
+    "bid_g_33500a787e27c740:R26BK01924873-000": {
+      "notified_at": "2026-12-25T15:54:01.340044+09:00",
+      "keyword": "구매",
+      "notice_type": "bid",
+      "topic": "bid_g_33500a787e27c740"
+    },
+    "and_bid_g_33500a787e27c740:R26BK01924873-000": {
+      "notified_at": "2026-12-25T15:54:01.506028+09:00",
+      "keyword": "구매",
+      "notice_type": "bid",
+      "topic": "and_bid_g_33500a787e27c740"
     }
   },
   "notified_prebids": {
