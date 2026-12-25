@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-25T22:29:48.171185+09:00",
+  "last_check": "2026-12-26T00:07:06.133190+09:00",
   "notified_bids": {
     "bid_s_1f592922614ca38c:R26BK01857292-000": {
       "notified_at": "2026-11-26T04:52:48.920319+09:00",
@@ -661434,6 +661434,54 @@
       "keyword": "경비",
       "notice_type": "bid",
       "topic": "and_bid_s_a21f4c8a32ad71d8"
+    },
+    "bid_s_2ee07ef88e18cae0:R26BK01924858-001": {
+      "notified_at": "2026-12-26T00:07:03.377747+09:00",
+      "keyword": "용역",
+      "notice_type": "bid",
+      "topic": "bid_s_2ee07ef88e18cae0"
+    },
+    "and_bid_s_2ee07ef88e18cae0:R26BK01924858-001": {
+      "notified_at": "2026-12-26T00:07:03.545811+09:00",
+      "keyword": "용역",
+      "notice_type": "bid",
+      "topic": "and_bid_s_2ee07ef88e18cae0"
+    },
+    "bid_s_2ee07ef88e18cae0:R26BK01924900-000": {
+      "notified_at": "2026-12-26T00:07:03.714464+09:00",
+      "keyword": "용역",
+      "notice_type": "bid",
+      "topic": "bid_s_2ee07ef88e18cae0"
+    },
+    "and_bid_s_2ee07ef88e18cae0:R26BK01924900-000": {
+      "notified_at": "2026-12-26T00:07:03.891164+09:00",
+      "keyword": "용역",
+      "notice_type": "bid",
+      "topic": "and_bid_s_2ee07ef88e18cae0"
+    },
+    "bid_s_f1d9444fc1f85128:R26BK01924858-001": {
+      "notified_at": "2026-12-26T00:07:04.041241+09:00",
+      "keyword": "유지보수",
+      "notice_type": "bid",
+      "topic": "bid_s_f1d9444fc1f85128"
+    },
+    "and_bid_s_f1d9444fc1f85128:R26BK01924858-001": {
+      "notified_at": "2026-12-26T00:07:04.196070+09:00",
+      "keyword": "유지보수",
+      "notice_type": "bid",
+      "topic": "and_bid_s_f1d9444fc1f85128"
+    },
+    "bid_s_f1d9444fc1f85128:R26BK01924900-000": {
+      "notified_at": "2026-12-26T00:07:04.428557+09:00",
+      "keyword": "유지보수",
+      "notice_type": "bid",
+      "topic": "bid_s_f1d9444fc1f85128"
+    },
+    "and_bid_s_f1d9444fc1f85128:R26BK01924900-000": {
+      "notified_at": "2026-12-26T00:07:04.596503+09:00",
+      "keyword": "유지보수",
+      "notice_type": "bid",
+      "topic": "and_bid_s_f1d9444fc1f85128"
     }
   },
   "notified_prebids": {
