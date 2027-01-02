@@ -1,5 +1,5 @@
 {
-  "last_check": "2027-01-02T07:10:43.764359+09:00",
+  "last_check": "2027-01-02T14:55:19.563578+09:00",
   "notified_bids": {
     "bid_s_465f222a27475e7f:R26BK01877766-000": {
       "notified_at": "2026-12-03T20:23:14.392471+09:00",
@@ -563562,6 +563562,42 @@
       "keyword": "연구",
       "notice_type": "bid",
       "topic": "and_bid_s_a0eadd0b05bc2eca"
+    },
+    "bid_s_2ee07ef88e18cae0:R26BK01931914-000": {
+      "notified_at": "2027-01-02T14:55:03.130524+09:00",
+      "keyword": "용역",
+      "notice_type": "bid",
+      "topic": "bid_s_2ee07ef88e18cae0"
+    },
+    "and_bid_s_2ee07ef88e18cae0:R26BK01931914-000": {
+      "notified_at": "2027-01-02T14:55:03.347484+09:00",
+      "keyword": "용역",
+      "notice_type": "bid",
+      "topic": "and_bid_s_2ee07ef88e18cae0"
+    },
+    "bid_s_2ee07ef88e18cae0:R27BK01932567-000": {
+      "notified_at": "2027-01-02T14:55:03.641642+09:00",
+      "keyword": "용역",
+      "notice_type": "bid",
+      "topic": "bid_s_2ee07ef88e18cae0"
+    },
+    "and_bid_s_2ee07ef88e18cae0:R27BK01932567-000": {
+      "notified_at": "2027-01-02T14:55:03.898042+09:00",
+      "keyword": "용역",
+      "notice_type": "bid",
+      "topic": "and_bid_s_2ee07ef88e18cae0"
+    },
+    "bid_s_8cd58eab1de8b2f5:R27BK01932567-000": {
+      "notified_at": "2027-01-02T14:55:04.340828+09:00",
+      "keyword": "전기",
+      "notice_type": "bid",
+      "topic": "bid_s_8cd58eab1de8b2f5"
+    },
+    "and_bid_s_8cd58eab1de8b2f5:R27BK01932567-000": {
+      "notified_at": "2027-01-02T14:55:04.519408+09:00",
+      "keyword": "전기",
+      "notice_type": "bid",
+      "topic": "and_bid_s_8cd58eab1de8b2f5"
     }
   },
   "notified_prebids": {
@@ -680204,6 +680240,42 @@
       "keyword": "구매",
       "notice_type": "prebid",
       "topic": "and_pre_g_33500a787e27c740"
+    },
+    "pre_s_2ee07ef88e18cae0:R27BD00321845": {
+      "notified_at": "2027-01-02T14:55:05.538445+09:00",
+      "keyword": "용역",
+      "notice_type": "prebid",
+      "topic": "pre_s_2ee07ef88e18cae0"
+    },
+    "and_pre_s_2ee07ef88e18cae0:R27BD00321845": {
+      "notified_at": "2027-01-02T14:55:05.780421+09:00",
+      "keyword": "용역",
+      "notice_type": "prebid",
+      "topic": "and_pre_s_2ee07ef88e18cae0"
+    },
+    "pre_s_2ee07ef88e18cae0:R27BD00321850": {
+      "notified_at": "2027-01-02T14:55:06.177030+09:00",
+      "keyword": "용역",
+      "notice_type": "prebid",
+      "topic": "pre_s_2ee07ef88e18cae0"
+    },
+    "and_pre_s_2ee07ef88e18cae0:R27BD00321850": {
+      "notified_at": "2027-01-02T14:55:06.422994+09:00",
+      "keyword": "용역",
+      "notice_type": "prebid",
+      "topic": "and_pre_s_2ee07ef88e18cae0"
+    },
+    "pre_s_2ee07ef88e18cae0:R27BD00321851": {
+      "notified_at": "2027-01-02T14:55:06.631926+09:00",
+      "keyword": "용역",
+      "notice_type": "prebid",
+      "topic": "pre_s_2ee07ef88e18cae0"
+    },
+    "and_pre_s_2ee07ef88e18cae0:R27BD00321851": {
+      "notified_at": "2027-01-02T14:55:06.855866+09:00",
+      "keyword": "용역",
+      "notice_type": "prebid",
+      "topic": "and_pre_s_2ee07ef88e18cae0"
     }
   }
 }
